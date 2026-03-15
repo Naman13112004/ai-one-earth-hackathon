@@ -1,0 +1,85 @@
+# Environments
+.env
+.env.local
+.venv
+venv/
+env/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning / Data Models
+*.pkl
+*.h5
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+data/
+datasets/
+models/*.pkl  # Ignoring specific locally trained models
+
+# Caches
+cache/
+.cache
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Node / JS (Frontend)
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.*
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
